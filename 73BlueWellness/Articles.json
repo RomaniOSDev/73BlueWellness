@@ -1,0 +1,83 @@
+[
+  {
+    "title": "Beginning the Blue Journey",
+    "content": "Swimming is more than a workout. It is a slow conversation between your body, your breath and the water. Start small: a few gentle laps, eyes on the line, attention on how your chest rises and falls. Each session is a page in your personal story with the pool.",
+    "category": "Journey",
+    "readTimeMinutes": 5,
+    "associatedPhoto": "girl1",
+    "publishDate": "2024-01-01T08:00:00Z"
+  },
+  {
+    "title": "Breath and Rhythm",
+    "content": "Breath is the metronome of your swim. Exhale fully under water, let go of tension in the jaw and neck, then turn your head softly for a calm inhale. When breath becomes smooth, your stroke becomes quieter, longer and more confident.",
+    "category": "Breathing",
+    "readTimeMinutes": 6,
+    "associatedPhoto": "girl2",
+    "publishDate": "2024-01-05T08:00:00Z"
+  },
+  {
+    "title": "Cycle and Water",
+    "content": "Your menstrual cycle changes how strong, light or tired you feel in the water. Instead of fighting these phases, learn to surf them: enjoy powerful trainings when energy is high and choose meditative, soft laps on low-energy days.",
+    "category": "Health",
+    "readTimeMinutes": 7,
+    "associatedPhoto": "girl3",
+    "publishDate": "2024-01-10T08:00:00Z"
+  },
+  {
+    "title": "Meditation in Motion",
+    "content": "Meditation in the pool is simple: pick one thing to feel. It can be the cool water on your shoulders, the sound of bubbles when you exhale, or the stretching of your body with every glide. Stay with this one sensation for a length or two, then gently choose another.",
+    "category": "Mindfulness",
+    "readTimeMinutes": 5,
+    "associatedPhoto": "girl4",
+    "publishDate": "2024-01-12T08:00:00Z"
+  },
+  {
+    "title": "Choosing Your Swim Gear",
+    "content": "Comfortable goggles, a swimsuit that feels like a second skin and a cap that keeps hair away from your face — these small details change how free your stroke feels. Gear is not about perfection, it is about removing distractions so your mind can rest in the water.",
+    "category": "Gear",
+    "readTimeMinutes": 4,
+    "associatedPhoto": "girl5",
+    "publishDate": "2024-01-15T08:00:00Z"
+  },
+  {
+    "title": "Fuel for the Pool",
+    "content": "Light, balanced meals and enough hydration help your body answer when you ask it for another lap. Notice which snacks keep you clear and light in the water and which make you heavy or sleepy. Your nutrition is a quiet coach that swims with you.",
+    "category": "Nutrition",
+    "readTimeMinutes": 6,
+    "associatedPhoto": "girl6",
+    "publishDate": "2024-01-18T08:00:00Z"
+  },
+  {
+    "title": "Softly Meeting Fear",
+    "content": "Fear of deep water or speed is not a sign that you do not belong in the pool. It is an invitation to move slower, closer to the wall, with someone you trust nearby. Every safe, calm length is a brick in the bridge between you and confidence.",
+    "category": "Mind",
+    "readTimeMinutes": 7,
+    "associatedPhoto": "girl7",
+    "publishDate": "2024-01-22T08:00:00Z"
+  },
+  {
+    "title": "Swimming for Your Back",
+    "content": "Gentle backstroke and slow freestyle can be a moving massage for your spine. Pay attention to length, not speed; imagine space opening between each vertebra with every glide. The goal is not pace, but relief and ease.",
+    "category": "Body",
+    "readTimeMinutes": 5,
+    "associatedPhoto": "girl8",
+    "publishDate": "2024-01-25T08:00:00Z"
+  },
+  {
+    "title": "Beauty in Water",
+    "content": "Beauty in swimming is not about numbers on the board. It is in the quiet, clean line of your body on the surface, the arc of your arm, the softness of your kick. When you swim from a place of care for yourself, the water reflects that beauty back.",
+    "category": "Beauty",
+    "readTimeMinutes": 4,
+    "associatedPhoto": "girl9",
+    "publishDate": "2024-01-28T08:00:00Z"
+  },
+  {
+    "title": "Stories of Blue Success",
+    "content": "Every swimmer has a first 25 meters they thought they could not finish, a morning when they almost stayed in bed, a fear they met in the deep end. Your story will also be made of such moments — small, private victories that slowly change who you feel you are.",
+    "category": "Stories",
+    "readTimeMinutes": 6,
+    "associatedPhoto": "girl10",
+    "publishDate": "2024-02-01T08:00:00Z"
+  }
+]
+

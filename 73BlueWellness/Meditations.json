@@ -1,0 +1,193 @@
+[
+  {
+    "title": "Morning Flow",
+    "description": "Start your day with gentle focus and a soft rhythm of breath and water.",
+    "durationMinutes": 15,
+    "associatedPhoto": "girl1",
+    "themeColorHex": 178175,
+    "steps": [
+      { "text": "Sit or stand comfortably and feel your feet or hips grounded.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Let your shoulders soften and the muscles around your eyes relax.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Look at the image and imagine cool blue light around your chest.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Inhale through the nose for four counts, exhale gently for six.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "With every exhale, release a little of yesterday from your body.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Feel your breath settling into a steady, morning rhythm.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Imagine the first easy laps of the day, slow and effortless.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Let your mind rest on one simple phrase: 'I arrive in this moment.'", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Notice how your body feels lighter with each gentle breath.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Thank yourself for giving this calm start to your blue day.", "inhaleSeconds": 4, "exhaleSeconds": 6 }
+    ]
+  },
+  {
+    "title": "Deep Calm",
+    "description": "Let go of daily tension and sink into quiet, weightless stillness.",
+    "durationMinutes": 12,
+    "associatedPhoto": "girl2",
+    "themeColorHex": 101968,
+    "steps": [
+      { "text": "Place your attention on the back of your neck and jaw.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "With each exhale, invite these muscles to soften and lengthen.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Imagine lying on the surface of warm, dark-blue water.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Feel that water holding the full weight of your body for you.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Inhale slowly through the nose, exhale with a soft 'haa' through the mouth.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Notice how every thought that appears can drift away like a cloud.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Let your breathing become quieter and more spacious.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Imagine darkness and silence at the bottom of the pool, peaceful and safe.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Rest for a few breaths without trying to change or fix anything.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "When you are ready, choose one calm word and silently repeat it: 'Still'.", "inhaleSeconds": 4, "exhaleSeconds": 8 }
+    ]
+  },
+  {
+    "title": "Breath Rhythm",
+    "description": "Synchronize breath and stroke to feel the ocean moving through you.",
+    "durationMinutes": 10,
+    "associatedPhoto": "girl3",
+    "themeColorHex": 178175,
+    "steps": [
+      { "text": "Bring your awareness to the natural length of your inhale and exhale.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Imagine your arm entering the water as you begin your inhale.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "See the bubbles leaving your lips in a long, steady exhale.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Match the length of each exhale to two easy arm strokes.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Let any rush or force drop away; only rhythm matters now.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Count quietly: inhale 1–2–3, exhale 1–2–3–4–5.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Notice how your body follows the breath instead of leading it.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Imagine finishing a length without losing this gentle metronome.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Let the rhythm become so natural you no longer have to count.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "End by taking one deeper, satisfied breath in and out.", "inhaleSeconds": 4, "exhaleSeconds": 6 }
+    ]
+  },
+  {
+    "title": "Blue Focus",
+    "description": "Focus your attention on the line under you and the blue around you.",
+    "durationMinutes": 8,
+    "associatedPhoto": "girl4",
+    "themeColorHex": 101968,
+    "steps": [
+      { "text": "Imagine yourself gliding above a single dark line on the pool floor.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Let everything outside the lane become soft and blurred.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Choose one point on the image in front of you and rest your gaze there.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Inhale as if you are pulling fresh blue light into your chest.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Exhale and imagine that light stretching the line longer and quieter.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Each time your mind jumps away, gently return it to the line.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Let your body become narrow and streamlined in your imagination.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Feel that you travel further with less effort as focus deepens.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Hold the sense of quiet blue attention for a few more breaths.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Release the image slowly and open your awareness to the whole room.", "inhaleSeconds": 4, "exhaleSeconds": 6 }
+    ]
+  },
+  {
+    "title": "Evening Release",
+    "description": "Close your training day with slow laps and gentle gratitude.",
+    "durationMinutes": 14,
+    "associatedPhoto": "girl5",
+    "themeColorHex": 178175,
+    "steps": [
+      { "text": "Scan your body from head to toes and notice where you still hold effort.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "On each exhale, imagine heavy water pulling that effort down and away.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Replay your day in the water: the first dive, the smoothest length.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Thank your shoulders, back and legs for everything they did today.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Inhale gently; exhale as if you are writing 'thank you' into the blue.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Let your breath grow slower, like evening light over a calm pool.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Imagine swimming two or three very slow, effortless lengths.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "With each imagined turn, you leave a piece of tension on the wall.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Rest for a moment in the feeling of a finished, complete training.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Before you end, choose one thing you are grateful for in the water today.", "inhaleSeconds": 4, "exhaleSeconds": 8 }
+    ]
+  },
+  {
+    "title": "Energy Wave",
+    "description": "Feel every stroke as a rising wave of strength and light.",
+    "durationMinutes": 9,
+    "associatedPhoto": "girl6",
+    "themeColorHex": 178175,
+    "steps": [
+      { "text": "Visualize a small wave building under your chest as you inhale.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "As you exhale, see that wave roll forward through your arms and hands.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Feel your legs joining the motion with a light, lively kick.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "On each breath, invite just a little more power, not effort.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Imagine the water pushing back and then giving that energy back to you.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Let your spine feel long and springy, like the crest of a wave.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Breathe in strength, breathe out anything that feels heavy or dull.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Picture yourself finishing a fast length with a smile, not tension.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Hold the sensation of bright, energized water all around you.", "inhaleSeconds": 3, "exhaleSeconds": 5 },
+      { "text": "Let the wave slowly settle as you return to calm, even breaths.", "inhaleSeconds": 4, "exhaleSeconds": 6 }
+    ]
+  },
+  {
+    "title": "Soft Recovery",
+    "description": "Move slowly, listen to your body and let the water carry you.",
+    "durationMinutes": 11,
+    "associatedPhoto": "girl7",
+    "themeColorHex": 101968,
+    "steps": [
+      { "text": "Notice any soreness or stiffness left from your last swim.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Imagine floating on your back, ears under water, sounds muted.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Breathe into the areas that need rest, especially shoulders and lower back.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "On each exhale, let your limbs feel a little heavier and more supported.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Picture yourself doing slow, loose drills—no rush, no counting time.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Soften your face and let your thoughts slow to match your easy pace.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Allow your breathing to widen in the ribs like water filling a tidal pool.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Stay here for a few breaths simply receiving rest from the water.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Promise your body one more gentle, recovery‑focused session this week.", "inhaleSeconds": 4, "exhaleSeconds": 8 },
+      { "text": "Close with a long exhale and the phrase: 'I let myself recover.'", "inhaleSeconds": 4, "exhaleSeconds": 8 }
+    ]
+  },
+  {
+    "title": "Confidence Lane",
+    "description": "Swim as if the whole lane belongs to your calm, steady power.",
+    "durationMinutes": 13,
+    "associatedPhoto": "girl8",
+    "themeColorHex": 178175,
+    "steps": [
+      { "text": "Remember a time you felt strong and sure in the water.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "See yourself stepping to the edge of your own private lane.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Inhale and feel your posture lengthen; exhale and drop your shoulders.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Imagine gliding off the wall with clean, deliberate strokes.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Each breath, repeat silently: 'This lane is mine.'", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Let mistakes or past sessions drift away behind you like bubbles.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Feel your kick and pull working together without forcing speed.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Picture yourself turning confidently, knowing you belong here.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Hold the image of finishing the set proud, not exhausted.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Anchor this feeling with one last steady breath in and out.", "inhaleSeconds": 4, "exhaleSeconds": 6 }
+    ]
+  },
+  {
+    "title": "Ocean Beauty",
+    "description": "Notice how light, water and your own movement create beauty together.",
+    "durationMinutes": 10,
+    "associatedPhoto": "girl9",
+    "themeColorHex": 101968,
+    "steps": [
+      { "text": "Look at the image and notice colors, shapes and textures in detail.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Imagine sunlight sliding over the surface of the pool or ocean.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "See your own body as part of this picture, not separate from it.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Inhale the feeling of brightness, exhale any harsh self‑talk.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Notice how every movement in water draws soft, changing lines of light.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Let yourself admire one detail of your stroke that you genuinely like.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Breathe as if you are painting slow, flowing shapes in the blue.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "See beauty in effort, in rest, in every stage of your swim journey.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Hold one image that feels especially beautiful and stay with it.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "End with the thought: 'Water and I create beauty together.'", "inhaleSeconds": 4, "exhaleSeconds": 6 }
+    ]
+  },
+  {
+    "title": "Success Current",
+    "description": "Remember every distance you have already crossed and the ones ahead.",
+    "durationMinutes": 16,
+    "associatedPhoto": "girl10",
+    "themeColorHex": 178175,
+    "steps": [
+      { "text": "Recall your very first memories of swimming or playing in water.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Breathe in and see a small blue thread connecting those moments.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Name quietly a few distances or fears you have already passed.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Let each exhale carry the words: 'I have already done so much.'", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Imagine a current under you that remembers every strong stroke.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "See that current flowing forward into the swims you still dream about.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Breathe with a little more space in your chest as confidence grows.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Visualize finishing a future goal distance with calm pride.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "Thank your past self for every training that built this current.", "inhaleSeconds": 4, "exhaleSeconds": 6 },
+      { "text": "End by promising one small, specific next step toward your blue success.", "inhaleSeconds": 4, "exhaleSeconds": 6 }
+    ]
+  }
+]
+
