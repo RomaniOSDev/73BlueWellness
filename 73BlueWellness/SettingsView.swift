@@ -29,11 +29,11 @@ struct SettingsView: View {
                             }
                             
                             settingsButton(title: "Privacy Policy", icon: "doc.text.fill", color: .blue) {
-                                openURL("https://example.com/privacy-policy")
+                                openURL("https://www.termsfeed.com/live/745a63ba-5f2c-41b6-b82e-d3378f1b26c4")
                             }
                             
                             settingsButton(title: "Terms of Use", icon: "scroll.fill", color: .green) {
-                                openURL("https://example.com/terms")
+                                openURL("https://www.termsfeed.com/live/76482216-f67c-41a0-91d4-7cdc630b22d8")
                             }
                         }
                         .padding(.horizontal)
